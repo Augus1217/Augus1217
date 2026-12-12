@@ -16,7 +16,7 @@ My favorite AI coding tools:
 
 Favorite Models:
 | Year | Models |
-| --- | --- | --- |
+| --- | --- |
 | 2025 | Gemini 2.5/3 Pro |
 | 2026 | GLM-5.3-Flash/Deepseek V4.1 Flash |
 <!--
