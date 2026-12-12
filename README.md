@@ -12,10 +12,13 @@ My favorite AI coding tools:
 | Year | Tools | Project |
 | --- | --- | --- |
 | 2025 | Gemini CLI/Github Copilot | [Chinese-Chess](https://github.com/Augus1217/Chinese-Chess), [Google-AI-Studio-Desktop](https://github.com/Augus1217/Google-AI-Studio-Desktop) |
-| 2026 | OpenCode | [BA-MemorialLobby-Player](https://github.com/Augus1217/BA-MemorialLobby-Player) |
+| 2026 | OpenCode/ZCode | [BA-MemorialLobby-Player](https://github.com/Augus1217/BA-MemorialLobby-Player), [CRK-Downloader](https://github.com/Augus1217/CRK-Downloader) |
 
-
-
+Favorite Models:
+| Year | Models |
+| --- | --- | --- |
+| 2025 | Gemini 2.5/3 Pro |
+| 2026 | GLM-5.3-Flash/Deepseek V4.1 Flash |
 <!--
 **Augus1217/Augus1217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
