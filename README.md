@@ -1,6 +1,6 @@
 ### Hi there, I'm Augus.  
 #### A student from Kaohsiung, Taiwan.  
-YangMing Junior High School 2nd grade student.  
+YangMing Junior High School 2nd grade.  
 CookieRun: Kingdom and Blue Archive player.
  
 Currently learning Python, C++ on [Zerojudge](zerojudge.tw).  
